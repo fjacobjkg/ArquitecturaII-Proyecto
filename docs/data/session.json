@@ -1,0 +1,1239 @@
+{
+  "id": 1762365592419,
+  "createdAt": "2025-11-05T17:59:52.419Z",
+  "createdAtLocal": "5/11/2025, 11:59:52",
+  "endpoint": "http://10.144.42.56/data",
+  "interval": 3000,
+  "counts": {
+    "drought": 8,
+    "bright": 8,
+    "hot": 9,
+    "cold": 9,
+    "normal": 46
+  },
+  "stats": {
+    "t": {
+      "min": 19.4,
+      "max": 31.3,
+      "avg": 23.21
+    },
+    "h": {
+      "min": 67,
+      "max": 81,
+      "avg": 76.15
+    },
+    "soil_pct": {
+      "min": 30,
+      "max": 84,
+      "avg": 41.89
+    },
+    "light_pct": {
+      "min": 47,
+      "max": 76,
+      "avg": 59.39
+    }
+  },
+  "samples": [
+    {
+      "ts": "2025-11-05T17:55:51.762Z",
+      "t": 22.6,
+      "h": 81,
+      "soil_raw": 605,
+      "soil_pct": 61,
+      "light_raw": 695,
+      "light_pct": 67,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:55:54.818Z",
+      "t": 22.6,
+      "h": 81,
+      "soil_raw": 605,
+      "soil_pct": 61,
+      "light_raw": 694,
+      "light_pct": 67,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:55:57.456Z",
+      "t": 22.6,
+      "h": 81,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 492,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:00.635Z",
+      "t": 22.6,
+      "h": 81,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 486,
+      "light_pct": 47,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:03.651Z",
+      "t": 22.6,
+      "h": 81,
+      "soil_raw": 607,
+      "soil_pct": 61,
+      "light_raw": 498,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:06.690Z",
+      "t": 22.6,
+      "h": 80,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 499,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:09.587Z",
+      "t": 22.2,
+      "h": 80,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 501,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:12.935Z",
+      "t": 22.2,
+      "h": 79,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 504,
+      "light_pct": 49,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:15.753Z",
+      "t": 22.2,
+      "h": 79,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 506,
+      "light_pct": 49,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:18.618Z",
+      "t": 22.2,
+      "h": 79,
+      "soil_raw": 606,
+      "soil_pct": 61,
+      "light_raw": 505,
+      "light_pct": 49,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:21.817Z",
+      "t": 22.2,
+      "h": 79,
+      "soil_raw": 634,
+      "soil_pct": 70,
+      "light_raw": 510,
+      "light_pct": 49,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:24.917Z",
+      "t": 21.8,
+      "h": 78,
+      "soil_raw": 671,
+      "soil_pct": 81,
+      "light_raw": 514,
+      "light_pct": 50,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:28.403Z",
+      "t": 21.8,
+      "h": 78,
+      "soil_raw": 675,
+      "soil_pct": 82,
+      "light_raw": 518,
+      "light_pct": 50,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:30.880Z",
+      "t": 21.8,
+      "h": 78,
+      "soil_raw": 676,
+      "soil_pct": 82,
+      "light_raw": 517,
+      "light_pct": 50,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:33.518Z",
+      "t": 21.8,
+      "h": 78,
+      "soil_raw": 678,
+      "soil_pct": 83,
+      "light_raw": 517,
+      "light_pct": 50,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:36.614Z",
+      "t": 21.8,
+      "h": 78,
+      "soil_raw": 683,
+      "soil_pct": 84,
+      "light_raw": 523,
+      "light_pct": 51,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:39.627Z",
+      "t": 21.4,
+      "h": 78,
+      "soil_raw": 683,
+      "soil_pct": 84,
+      "light_raw": 523,
+      "light_pct": 51,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:42.735Z",
+      "t": 21.4,
+      "h": 77,
+      "soil_raw": 667,
+      "soil_pct": 79,
+      "light_raw": 518,
+      "light_pct": 50,
+      "alerts": {
+        "drought": true,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:45.485Z",
+      "t": 21.4,
+      "h": 77,
+      "soil_raw": 522,
+      "soil_pct": 36,
+      "light_raw": 523,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:48.607Z",
+      "t": 21.4,
+      "h": 77,
+      "soil_raw": 503,
+      "soil_pct": 30,
+      "light_raw": 523,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:52.053Z",
+      "t": 21.4,
+      "h": 77,
+      "soil_raw": 505,
+      "soil_pct": 31,
+      "light_raw": 513,
+      "light_pct": 50,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:54.501Z",
+      "t": 21.3,
+      "h": 77,
+      "soil_raw": 505,
+      "soil_pct": 31,
+      "light_raw": 508,
+      "light_pct": 49,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:56:57.434Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 506,
+      "soil_pct": 31,
+      "light_raw": 542,
+      "light_pct": 52,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:00.527Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 507,
+      "soil_pct": 32,
+      "light_raw": 783,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:03.752Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 507,
+      "soil_pct": 32,
+      "light_raw": 782,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:08.437Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 508,
+      "soil_pct": 32,
+      "light_raw": 782,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:14.363Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 509,
+      "soil_pct": 32,
+      "light_raw": 782,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:14.584Z",
+      "t": 21,
+      "h": 77,
+      "soil_raw": 509,
+      "soil_pct": 32,
+      "light_raw": 781,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:15.574Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 509,
+      "soil_pct": 32,
+      "light_raw": 784,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:18.635Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 509,
+      "soil_pct": 32,
+      "light_raw": 784,
+      "light_pct": 76,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:21.875Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 509,
+      "soil_pct": 32,
+      "light_raw": 777,
+      "light_pct": 75,
+      "alerts": {
+        "drought": false,
+        "bright": true,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:24.433Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 510,
+      "soil_pct": 32,
+      "light_raw": 603,
+      "light_pct": 58,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:27.669Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 510,
+      "soil_pct": 32,
+      "light_raw": 494,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:34.137Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 511,
+      "soil_pct": 33,
+      "light_raw": 497,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:35.472Z",
+      "t": 20.6,
+      "h": 78,
+      "soil_raw": 510,
+      "soil_pct": 32,
+      "light_raw": 493,
+      "light_pct": 48,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:36.715Z",
+      "t": 20.2,
+      "h": 78,
+      "soil_raw": 511,
+      "soil_pct": 33,
+      "light_raw": 506,
+      "light_pct": 49,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:39.434Z",
+      "t": 20.2,
+      "h": 78,
+      "soil_raw": 512,
+      "soil_pct": 33,
+      "light_raw": 518,
+      "light_pct": 50,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:42.551Z",
+      "t": 20.2,
+      "h": 76,
+      "soil_raw": 511,
+      "soil_pct": 33,
+      "light_raw": 527,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:45.674Z",
+      "t": 20.2,
+      "h": 76,
+      "soil_raw": 511,
+      "soil_pct": 33,
+      "light_raw": 530,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:48.680Z",
+      "t": 19.8,
+      "h": 75,
+      "soil_raw": 512,
+      "soil_pct": 33,
+      "light_raw": 527,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:51.752Z",
+      "t": 19.8,
+      "h": 75,
+      "soil_raw": 512,
+      "soil_pct": 33,
+      "light_raw": 526,
+      "light_pct": 51,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:54.851Z",
+      "t": 19.8,
+      "h": 75,
+      "soil_raw": 512,
+      "soil_pct": 33,
+      "light_raw": 653,
+      "light_pct": 63,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:57:57.720Z",
+      "t": 19.4,
+      "h": 75,
+      "soil_raw": 513,
+      "soil_pct": 33,
+      "light_raw": 681,
+      "light_pct": 66,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:00.735Z",
+      "t": 19.4,
+      "h": 76,
+      "soil_raw": 513,
+      "soil_pct": 33,
+      "light_raw": 702,
+      "light_pct": 68,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:04.337Z",
+      "t": 19.4,
+      "h": 76,
+      "soil_raw": 513,
+      "soil_pct": 33,
+      "light_raw": 681,
+      "light_pct": 66,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:06.434Z",
+      "t": 19.4,
+      "h": 77,
+      "soil_raw": 513,
+      "soil_pct": 33,
+      "light_raw": 655,
+      "light_pct": 64,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:09.984Z",
+      "t": 19.4,
+      "h": 77,
+      "soil_raw": 514,
+      "soil_pct": 34,
+      "light_raw": 672,
+      "light_pct": 65,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:12.719Z",
+      "t": 19.9,
+      "h": 79,
+      "soil_raw": 514,
+      "soil_pct": 34,
+      "light_raw": 666,
+      "light_pct": 65,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": true
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:15.840Z",
+      "t": 22.2,
+      "h": 78,
+      "soil_raw": 514,
+      "soil_pct": 34,
+      "light_raw": 676,
+      "light_pct": 66,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:18.570Z",
+      "t": 22.3,
+      "h": 78,
+      "soil_raw": 514,
+      "soil_pct": 34,
+      "light_raw": 638,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:21.857Z",
+      "t": 23,
+      "h": 78,
+      "soil_raw": 515,
+      "soil_pct": 34,
+      "light_raw": 626,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:24.702Z",
+      "t": 24.1,
+      "h": 77,
+      "soil_raw": 515,
+      "soil_pct": 34,
+      "light_raw": 624,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:28.102Z",
+      "t": 24.1,
+      "h": 77,
+      "soil_raw": 516,
+      "soil_pct": 34,
+      "light_raw": 627,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:30.685Z",
+      "t": 24.8,
+      "h": 76,
+      "soil_raw": 516,
+      "soil_pct": 34,
+      "light_raw": 624,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:33.835Z",
+      "t": 24.8,
+      "h": 76,
+      "soil_raw": 515,
+      "soil_pct": 34,
+      "light_raw": 619,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:36.586Z",
+      "t": 25.3,
+      "h": 76,
+      "soil_raw": 516,
+      "soil_pct": 34,
+      "light_raw": 618,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:39.638Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 516,
+      "soil_pct": 34,
+      "light_raw": 626,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:42.747Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 517,
+      "soil_pct": 35,
+      "light_raw": 623,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:45.818Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 517,
+      "soil_pct": 35,
+      "light_raw": 624,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:48.672Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 517,
+      "soil_pct": 35,
+      "light_raw": 624,
+      "light_pct": 60,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:52.253Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 518,
+      "soil_pct": 35,
+      "light_raw": 627,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:56.251Z",
+      "t": 25.8,
+      "h": 75,
+      "soil_raw": 518,
+      "soil_pct": 35,
+      "light_raw": 700,
+      "light_pct": 68,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:58:58.083Z",
+      "t": 25.4,
+      "h": 75,
+      "soil_raw": 518,
+      "soil_pct": 35,
+      "light_raw": 699,
+      "light_pct": 68,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:00.746Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 519,
+      "soil_pct": 35,
+      "light_raw": 679,
+      "light_pct": 66,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:03.763Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 519,
+      "soil_pct": 35,
+      "light_raw": 669,
+      "light_pct": 65,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:06.937Z",
+      "t": 25.3,
+      "h": 75,
+      "soil_raw": 519,
+      "soil_pct": 35,
+      "light_raw": 631,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:09.778Z",
+      "t": 25.8,
+      "h": 75,
+      "soil_raw": 519,
+      "soil_pct": 35,
+      "light_raw": 639,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:12.671Z",
+      "t": 26.2,
+      "h": 75,
+      "soil_raw": 520,
+      "soil_pct": 35,
+      "light_raw": 636,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:15.585Z",
+      "t": 26.7,
+      "h": 74,
+      "soil_raw": 520,
+      "soil_pct": 35,
+      "light_raw": 639,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:18.419Z",
+      "t": 27.1,
+      "h": 73,
+      "soil_raw": 520,
+      "soil_pct": 35,
+      "light_raw": 632,
+      "light_pct": 61,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:21.681Z",
+      "t": 27.6,
+      "h": 73,
+      "soil_raw": 520,
+      "soil_pct": 35,
+      "light_raw": 648,
+      "light_pct": 63,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": false,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:24.517Z",
+      "t": 28,
+      "h": 72,
+      "soil_raw": 521,
+      "soil_pct": 36,
+      "light_raw": 643,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:27.568Z",
+      "t": 28.5,
+      "h": 71,
+      "soil_raw": 521,
+      "soil_pct": 36,
+      "light_raw": 640,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:30.655Z",
+      "t": 28.9,
+      "h": 71,
+      "soil_raw": 521,
+      "soil_pct": 36,
+      "light_raw": 645,
+      "light_pct": 63,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:33.669Z",
+      "t": 28.9,
+      "h": 70,
+      "soil_raw": 522,
+      "soil_pct": 36,
+      "light_raw": 649,
+      "light_pct": 63,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:36.721Z",
+      "t": 29.8,
+      "h": 69,
+      "soil_raw": 522,
+      "soil_pct": 36,
+      "light_raw": 635,
+      "light_pct": 62,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:39.955Z",
+      "t": 30.2,
+      "h": 67,
+      "soil_raw": 522,
+      "soil_pct": 36,
+      "light_raw": 650,
+      "light_pct": 63,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:42.741Z",
+      "t": 30.8,
+      "h": 67,
+      "soil_raw": 523,
+      "soil_pct": 36,
+      "light_raw": 671,
+      "light_pct": 65,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:48.056Z",
+      "t": 31.3,
+      "h": 67,
+      "soil_raw": 522,
+      "soil_pct": 36,
+      "light_raw": 711,
+      "light_pct": 69,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    },
+    {
+      "ts": "2025-11-05T17:59:48.454Z",
+      "t": 31.3,
+      "h": 67,
+      "soil_raw": 524,
+      "soil_pct": 37,
+      "light_raw": 712,
+      "light_pct": 69,
+      "alerts": {
+        "drought": false,
+        "bright": false,
+        "hot": true,
+        "cold": false
+      }
+    }
+  ],
+  "filename": "session-2025-11-05T11-59-52.json"
+}

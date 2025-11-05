@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maceta Inteligente</title>
+
+  <!-- Fuentes & Iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Chart.js como global -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- App modular -->
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="container top-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Maceta Inteligente" class="logo" />
+        <h1>Maceta Inteligente</h1>
+      </div>
+
+      <div id="badge" class="badge">
+        <i id="badgeIcon" class="ri-loader-4-line ri-spin"></i>
+        <span id="badgeText">Conectando…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-title">
+        <i class="ri-sliders-line"></i>
+        <span>Configuración</span>
+      </div>
+
+      <div class="controls">
+        <div class="row">
+          <div class="field">
+            <label for="endpoint">Endpoint del Wemos</label>
+            <input id="endpoint" type="url" placeholder="http://192.168.1.X" />
+          </div>
+
+          <div class="field">
+            <label for="interval">Intervalo</label>
+            <select id="interval">
+              <option value="1000">1 segundo</option>
+              <option value="3000" selected>3 segundos</option>
+              <option value="5000">5 segundos</option>
+            </select>
+          </div>
+
+          <div class="buttons">
+            <button id="btnStart" class="btn btn-primary">
+              <i class="ri-play-fill"></i> Iniciar
+            </button>
+            <button id="btnStop" class="btn btn-ghost" disabled>
+              <i class="ri-pause-fill"></i> Detener
+            </button>
+          </div>
+        </div>
+
+        <div class="row muted sm between">
+          <div><b>Última actualización:</b> <span id="last">—</span></div>
+          <div><b>Fuente:</b> <span id="source">—</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card kpi">
+        <div class="kpi-icon"><i class="ri-thermometer-line"></i></div>
+        <div class="kpi-title">Temperatura</div>
+        <div class="kpi-value"><span id="t">--</span><small>°C</small></div>
+      </div>
+
+      <div class="card kpi">
+        <div class="kpi-icon"><i class="ri-drop-line"></i></div>
+        <div class="kpi-title">Humedad Aire</div>
+        <div class="kpi-value"><span id="h">--</span><small>%</small></div>
+      </div>
+
+      <div class="card kpi">
+        <div class="kpi-icon"><i class="ri-plant-line"></i></div>
+        <div class="kpi-title">Humedad Suelo</div>
+        <div class="kpi-value"><span id="soilPct">--</span><small>%</small></div>
+        <div class="sub">
+          <abbr class="hint" title="Valor ADC">Valor ADC</abbr>: <span id="soilRaw">—</span>
+        </div>
+      </div>
+
+      <div class="card kpi">
+        <div class="kpi-icon"><i class="ri-sun-line"></i></div>
+        <div class="kpi-title">Intensidad Luz</div>
+        <div class="kpi-value"><span id="lightPct">--</span><small>%</small></div>
+        <div class="sub">
+          <abbr class="hint" title="Valor ADC">Valor ADC</abbr>: <span id="lightRaw">—</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <i class="ri-error-warning-line"></i>
+        <span>Alertas Activas</span>
+      </div>
+      <div class="chips">
+        <span id="aD" class="chip"><i class="ri-plant-line"></i> Sequía</span>
+        <span id="aB" class="chip"><i class="ri-sun-line"></i> Sol Intenso</span>
+        <span id="aH" class="chip"><i class="ri-temp-hot-line"></i> Alta Temp</span>
+        <span id="aC" class="chip"><i class="ri-temp-cold-line"></i> Baja Temp</span>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-title"><i class="ri-line-chart-line"></i><span>Temperatura & Humedad</span></div>
+        <canvas id="chartLine1"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><i class="ri-line-chart-line"></i><span>Suelo & Luz</span></div>
+        <canvas id="chartLine2"></canvas>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title"><i class="ri-pie-chart-2-line"></i><span>Distribución de Alertas</span></div>
+      <canvas id="chartPie"></canvas>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <i class="ri-save-3-line"></i>
+        <span>Guardar Sesión</span>
+      </div>
+      <div class="row between">
+        <p class="muted">Guarda la sesión actual en formato JSON </p>
+        <button id="btnSnapshot" class="btn btn-success">
+          <i class="ri-save-3-line"></i> Guardar Sesión
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="year"></span> Maceta Inteligente</footer>
+</body>
+</html>

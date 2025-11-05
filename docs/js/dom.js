@@ -1,0 +1,23 @@
+export const DOM = {
+t: document.getElementById('t'),
+h: document.getElementById('h'),
+soilPct: document.getElementById('soilPct'),
+soilRaw: document.getElementById('soilRaw'),
+lightPct: document.getElementById('lightPct'),
+lightRaw: document.getElementById('lightRaw'),
+badge: document.getElementById('badge'),
+badgeIcon: document.getElementById('badgeIcon'),
+badgeText: document.getElementById('badgeText'),
+last: document.getElementById('last'),
+source: document.getElementById('source'),
+endpoint: document.getElementById('endpoint'),
+interval: document.getElementById('interval'),
+btnStart: document.getElementById('btnStart'),
+btnStop: document.getElementById('btnStop'),
+alertD: document.getElementById('aD'),
+alertB: document.getElementById('aB'),
+alertH: document.getElementById('aH'),
+alertC: document.getElementById('aC'),
+btnSnapshot: document.getElementById('btnSnapshot'),
+year: document.getElementById('year')
+};
